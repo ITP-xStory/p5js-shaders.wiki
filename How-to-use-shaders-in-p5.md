@@ -1,10 +1,3 @@
-## How do we use a shader?
-
-
-## HOW TO SET IT UP IN P5
-
-
-
 *   The simplest setup! \
 Do not introduce uniforms yet! See my comment further down "search gradient"
 
