@@ -16,6 +16,6 @@ Position x = width, y = height or (width, height) for a sketch, is position (1.0
 
 This means, that as far as your shader is concerned, your canvas has a size of 1, going from (0.0, 0.0) in the lower left corner to (1.0, 1.0) in the upper right corner!
 
-## Drawing of Canvas Scale 0 to 1
+### Drawing of Canvas Scale 0 to 1
 
 Since everything is defined between 0 and 1. Always write out the whole floating point value, including the punctuation! Do not write (0,0,1) for blue, write (0.0, 0.0, 1.0). This is because different graphics cards are more or less piggy, and if you have a piggy graphics card, the shader will not run!
