@@ -1,3 +1,5 @@
+1. Write about normalization here
+
 ### Get used to thinking about the space between 0 and 1!
 
 When writing shaders everything you need to do exists in the space between 0 and 1!
