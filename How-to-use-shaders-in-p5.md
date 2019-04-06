@@ -18,37 +18,45 @@ let theShader;
 
 Then we have to preload our shader files and store them in our shader variable, so that they are loaded before the sketch runs its setup or draw functions. Our shaders require two files, more on that later.
 
-**function preload(){**
+```js
+function preload(){
 
-**  theShader = loadShader('shader.vert', 'shader.frag');**
+theShader = loadShader('shader.vert', 'shader.frag');
 
-**}**
+}
+```
 
 Now in setup we create our canvas. Shaders in p5.js are rendered using WebGL, so we must make sure to specify WEBGL as the third parameter in the createCanvas() function.
 
 We also specify noStroke() for this example so our shader is borderless.
 
-**function setup() {**
+```js
+function setup() {
 
-**createCanvas(200,200,WEBGL);**
+createCanvas(200,200,WEBGL);
 
-**}**
+}
+```
 
 Now in draw we must set our active shader using the built in shader() function, and create a p5 rect for the shader to be applied to (you can apply shaders to any shape).
 
-**function draw() {**
+```js
+function draw() {
 
-**  shader(theShader);**
+  shader(theShader);
 
-**  rect(0,0,width,height);**
+  rect(0,0,width,height);
 
-**}**
+}
+```
 
 And that's it for the p5 code!
 
 ___________________________________________
 
-**Sketch.js**
+# p5.js Code
+
+```js
 
 // a shader variable
 
@@ -95,3 +103,5 @@ function windowResized(){
   resizeCanvas(windowWidth, windowHeight);
 
 }
+
+```
