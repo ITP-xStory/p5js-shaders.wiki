@@ -76,8 +76,6 @@ void main() {
 
   vec4 positionVec4 = vec4(aPosition, 1.0);
 
-  
-
   // scale the rect by two, and move it to the center of the screen
 
   // if we don't do this, it will appear with its bottom left corner in the center of the sketch
