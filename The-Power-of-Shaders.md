@@ -19,10 +19,3 @@ Just to show power of shaders.
 You should be looking into shader
 
 And when not to ...
-
-
-## Learn more about shaders
-
-There are some amazing resources on the web for learning more about shaders.
-
-We hope that this introduction has given you the basics for learning more…
