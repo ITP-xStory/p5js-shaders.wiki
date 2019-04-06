@@ -20,7 +20,9 @@ This means, that as far as your shader is concerned, your canvas has a size of 1
 
 ### Drawing of Canvas Scale 0 to 1
 
-Since everything is defined between 0 and 1. Always write out the whole floating point value, including the punctuation! Do not write (0,0,1) for blue, write (0.0, 0.0, 1.0). This is because different graphics cards are more or less piggy, and if you have a piggy graphics card, the shader will not run!
+Since everything is defined between 0 and 1. Always write out the whole floating point value, including the punctuation! Do not write (0,0,1) for blue, write (0.0, 0.0, 1.0). This is because different graphics cards are more or less picky, and if you have a picky graphics card, the shader will not run!
+
+Now that we know that every position is defined as a float between 0 and 1 we can make a gradient, and we know about uniforms, let's put it to work!
 
 #
 
