@@ -31,7 +31,6 @@ Since everything is defined between 0 and 1. Always write out the whole floating
 **Writing a fill() that is a gradient**
 
 [https://gradient-color.glitch.me](https://gradient-color.glitch.me)
-
 #
 
 **Content of shader.vert file**
