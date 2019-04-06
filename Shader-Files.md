@@ -30,9 +30,10 @@ ___________________________________________
 
 **Content of shader.vert file**
 
+```glsl
+
 // These are necessary definitions that let you graphics card know how to render the shader
 
-```glsl
 #ifdef GL_ES
 
 precision mediump float;
