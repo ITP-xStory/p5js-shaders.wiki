@@ -20,8 +20,7 @@ ___________________________________________
 
 **EXAMPLE:**
 
-**Coloring your background using a shader **
-
+**Coloring your background using a shader**
 **Writing our own version of fill()**
 
 [https://glitch.com/~one-color](https://glitch.com/~one-color) 
