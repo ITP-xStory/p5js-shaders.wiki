@@ -12,7 +12,7 @@ The programs run like this:
 
 The .vert file is run first, and automatically passes the calculations we did about the geometry on our canvas on to the .frag program. The fragment shader then colors the pixels according to their positions!
 
-_The important thing you need to know is that the content of these two files will apply to all pixels! These two programs are run simultaneously for every single pixel on you canvas. _
+**The important thing you need to know is that the content of these two files will apply to all pixels! These two programs are run simultaneously for every single pixel on you canvas.**
 
 Let us look at a simple example: 
 
@@ -20,7 +20,8 @@ ___________________________________________
 
 **EXAMPLE:**
 
-**Coloring your background using a shader **
+**Coloring your background using a shader**
+
 **Writing our own version of fill()**
 
 [https://glitch.com/~one-color](https://glitch.com/~one-color) 
