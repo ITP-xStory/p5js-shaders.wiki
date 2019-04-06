@@ -98,6 +98,8 @@ void main() {
 
 **Content of shader.frag file**
 
+```glsl
+
 // These are necessary definitions that let you graphics card know how to render the shader
 
 #ifdef GL_ES
@@ -123,3 +125,5 @@ void main() {
     gl_FragColor = vec4(color, 1.0);
 
 }
+
+```
