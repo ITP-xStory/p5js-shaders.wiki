@@ -13,7 +13,7 @@ Let's look at a pared down example of a shader in a P5 sketch so we can begin to
 First we create a variable that will hold our shader in our p5 sketch.
 
 ```js
-**let theShader;**
+let theShader;
 ```
 
 Then we have to preload our shader files and store them in our shader variable, so that they are loaded before the sketch runs its setup or draw functions. Our shaders require two files, more on that later.
